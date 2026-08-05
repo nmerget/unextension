@@ -39,13 +39,13 @@
     "cac": "7.0.0",
     "cosmiconfig": "9.0.2",
     "cosmiconfig-typescript-loader": "6.3.0",
-    "fs-extra": "11.3.6",
-    "rollup": "4.62.2"
+    "fs-extra": "11.4.0",
+    "rollup": "4.62.4"
   },
   "devDependencies": {
     "@types/fs-extra": "11.0.4",
-    "@types/node": "26.1.0",
-    "fast-check": "4.8.0",
-    "typescript": "6.0.3"
+    "@types/node": "26.1.2",
+    "fast-check": "4.9.0",
+    "typescript": "7.0.2"
   }
 }
